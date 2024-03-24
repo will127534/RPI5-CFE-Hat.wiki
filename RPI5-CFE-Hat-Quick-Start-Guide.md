@@ -23,7 +23,6 @@ If you want to use the automount feature, you will need to either: 1. connect th
 For Qwiic:  
 ![](https://github.com/will127534/RPI5-CFE-Hat/blob/images/_DSC4418.jpg) 
 
-
 For 2x3 pin connector:  
-
+![](https://github.com/will127534/RPI5-CFE-Hat/blob/images/_DSC4179.jpg) 
 
