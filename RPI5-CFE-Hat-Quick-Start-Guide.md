@@ -31,6 +31,10 @@ For 2x3 pin connector:
 `wget https://github.com/will127534/RPI5-CFE-Hat/raw/main/Software/automount.py`  
 2. Enable I2C port by `sudo raspi-config` and Interface Options -> I2C -> Enable
 3. By default the script is using I2C port 1, if you need to change it to port other then the default I2C port on the RPI GPIO, do `nano ./automount.py` and change the line `i2c_ch = 1` to match the port  
+4. Install python library
+```
+sudo apt install python3-smbus python3-psutil
+```
 4. Run the script on startup with crontab by `crontab -e`, select nano and write the following line on the bottom
 ```
 @reboot python3 /home/pi/automount.py
